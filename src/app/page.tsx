@@ -12,7 +12,7 @@ export default function Home() {
           height={160}
           className="rounded-full shadow-lg"
         />
-        <h2 className="text-4xl font-extrabold text-blue-700">Hi, I’m Falak 👋</h2>
+        <h2 className="text-4xl font-extrabold text-blue-700">Hi, I’m madiha 👋</h2>
         <p className="text-gray-600 max-w-2xl">
           I’m a passionate developer learning Next.js and Tailwind CSS.  
           I love creating clean and modern web applications.
